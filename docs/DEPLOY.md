@@ -1,6 +1,34 @@
 # Deployment
 
-Supabase for accounts, database and images; Railway for the backend; Vercel for the frontend.
+Two ways: everything on Vercel (option A), or Supabase, Railway and Vercel (option B).
+
+# Option A: everything on Vercel
+
+`vercel.json` runs the Next.js site and the backend container as one project, and calls the cleanup every 30 minutes.
+
+1. Import the repository, leaving the root directory empty. In **Storage**, connect a **private** Blob store (adds
+   `BLOB_READ_WRITE_TOKEN`) and a Postgres database such as Neon (adds `DATABASE_URL`).
+2. Set these variables, then redeploy:
+
+| Variable | Value |
+|---|---|
+| `APP_SECRET`, `CRON_SECRET` | a separate `openssl rand -hex 32` for each |
+| `STORAGE_MODE` | `vercel_blob` |
+| `WORKER_MODE` | `request` |
+| `AUTH_MODE` | `local` |
+| `ALLOWED_ORIGINS` | your site's address |
+| `TRUSTED_PROXY_HOPS` | `1` |
+| `TRYON_TIMEOUT_S` | `110`, so two attempts fit in the 300 second function limit |
+| `TRYON_PROVIDER`, `TRYON_API_KEY` | see the README. Leave out to keep previews off |
+
+What differs from an always-on server:
+
+- Containers sleep between requests, so the open try-on page runs each preview. If the page closes before one starts, it starts when
+  the page is opened again.
+- Expired photos can't be opened from the moment they expire. The files are deleted at the next cleanup, up to 30 minutes later.
+- `AUTH_MODE=local` has no email confirmation or password reset. Use Supabase auth if you need them.
+
+# Option B: Supabase, Railway and Vercel
 
 ## 1. Supabase
 
@@ -35,7 +63,7 @@ site-wide limits remain the real spending protection.
 
 ## 3. Frontend on Vercel
 
-Import the repository, set the root directory to `frontend`, and add `BACKEND_URL=https://<backend>`. The address is fixed at build
+Import the repository, set the root directory to `frontend` (this skips the root `vercel.json`), and add `BACKEND_URL=https://<backend>`. The address is fixed at build
 time, so redeploy after changing it. The camera only works over HTTPS, which Vercel provides.
 
 ## 4. Before launch
@@ -47,6 +75,6 @@ time, so redeploy after changing it. The camera only works over HTTPS, which Ver
 
 ## Retention
 
-Expired photos, analyses and previews are deleted every five minutes while the backend runs. Failed file deletions are kept in
+Expired photos, analyses and previews are deleted every five minutes while the backend runs (every 30 minutes in option A). Failed file deletions are kept in
 `file_deletions` and retried. Default 24 hours (`RETENTION_HOURS`); people can choose 1 hour to 30 days. Database backups follow
 your Supabase plan's own retention.

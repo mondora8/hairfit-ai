@@ -15,6 +15,7 @@ def pool() -> ConnectionPool:
     if _pool is None:
         # prepare_threshold=None keeps this working behind Supabase's transaction pooler
         _pool = ConnectionPool(settings().database_url, min_size=1, max_size=10, timeout=10,
+                               check=ConnectionPool.check_connection,  # connections die while a serverless instance sleeps
                                kwargs={"row_factory": dict_row, "prepare_threshold": None}, open=True)
     return _pool
 

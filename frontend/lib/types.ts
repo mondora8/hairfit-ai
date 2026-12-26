@@ -41,6 +41,6 @@ export interface Saved { id: string; preview_url: string | null; options: Job['o
 export interface Me { id: string; email: string | null; guest: boolean; preferences: Pref[]; retention_hours: number }
 export interface Config {
   auth_mode: 'local' | 'supabase'; supabase_url: string; supabase_anon_key: string;
-  tryon: { ready: boolean; provider: string | null; guest_limit: number; user_limit: number };
+  tryon: { ready: boolean; run_in_request: boolean; provider: string | null; guest_limit: number; user_limit: number };
   max_upload_mb: number; retention_hours: number; consent_version: string;
 }

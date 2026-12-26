@@ -3,6 +3,7 @@ import time
 
 import cv2
 import numpy as np
+import pytest
 from PIL import Image
 
 from app import db, jobs, storage
@@ -218,3 +219,51 @@ def test_supabase_clients(monkeypatch):
         security.decode_token(security.issue_token(security.new_id(), False)); raise AssertionError
     except security.HTTPException as e:
         assert e.status_code == 401
+
+
+def test_request_worker_mode(guest, model, monkeypatch):
+    """Serverless hosting: a queued preview waits for /run, runs once, and expired photos go when the scheduler calls."""
+    s = settings()
+    from app import jobs
+    jobs.stop()
+    monkeypatch.setattr(s, "worker_mode", "request")
+    monkeypatch.setattr(s, "cron_secret", "c" * 32)
+    try:
+        assert guest.c.get("/api/config").json()["tryon"]["run_in_request"] is True
+        sid = guest.analysed()
+        j = guest.post(f"/sessions/{sid}/tryons", json={"style": "textured-crop", "consent": True}).json()
+        assert guest.get(f"/tryons/{j['id']}").json()["status"] == "queued"
+        done = guest.post(f"/tryons/{j['id']}/run").json()
+        assert done["status"] == "succeeded" and done["url"]
+        calls = model.calls
+        assert guest.post(f"/tryons/{j['id']}/run").json()["status"] == "succeeded" and model.calls == calls
+        assert guest.c.get("/api/cron/cleanup").status_code == 401
+        assert guest.c.get("/api/cron/cleanup", headers={"Authorization": "Bearer wrong"}).status_code == 401
+        db.q("update photo_sessions set expires_at=now() - interval '1 minute' where id=%s", sid)
+        assert guest.c.get("/api/cron/cleanup", headers={"Authorization": "Bearer " + "c" * 32}).json()["expired"] >= 1
+        assert not db.one("select 1 from photo_sessions where id=%s", sid)
+    finally:
+        monkeypatch.setattr(s, "worker_mode", "threads")
+        jobs.start()
+
+
+def test_vercel_blob_storage(monkeypatch):
+    from vercel.blob import sync
+    seen = []
+    monkeypatch.setattr(sync, "put_blob", lambda p, d, **k: seen.append(("put", p, k["access"])))
+    monkeypatch.setattr(sync, "delete_blob", lambda p, **k: seen.append(("delete", p)))
+
+    def missing(p, **k):
+        raise sync.BlobNotFoundError("gone")
+    monkeypatch.setattr(sync, "get_blob", missing)
+    st = storage.VercelBlobStorage()
+    st.put("a.jpg", b"1"); st.delete("a.jpg")
+    assert st.get("a.jpg") is None and seen == [("put", "a.jpg", "private"), ("delete", "a.jpg")]
+
+
+def test_production_needs_a_cleanup_secret():
+    from app.config import Settings
+    ok = dict(environment="production", app_secret="x" * 40, storage_mode="vercel_blob", worker_mode="request")
+    Settings(_env_file=None, **ok, cron_secret="s" * 20)
+    with pytest.raises(ValueError):
+        Settings(_env_file=None, **ok, cron_secret="")

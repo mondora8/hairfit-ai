@@ -24,7 +24,11 @@ def _stage(job_id, stage):
     db.q("update try_on_jobs set stage=%s where id=%s", stage, job_id)
 
 
-def claim():
+def claim(job_id=None):
+    """Take the oldest queued job, or one particular job if it is still queued."""
+    if job_id:
+        return db.one("""update try_on_jobs set status='running', stage='preparing', started_at=now(), attempts=attempts+1
+            where id=%s and status='queued' returning *""", job_id)
     return db.one("""update try_on_jobs set status='running', stage='preparing', started_at=now(), attempts=attempts+1
         where id = (select id from try_on_jobs where status='queued' order by created_at for update skip locked limit 1) returning *""")
 
@@ -86,20 +90,32 @@ def _worker():
             _wake.wait(2)
             _wake.clear()
             continue
-        t = time.time()
+        process(job)
+
+
+def process(job):
+    """Run a claimed job and always leave it finished or failed."""
+    t = time.time()
+    try:
+        run(job)
+    except provider.ProviderError as e:
+        _fail(job, e.code, e.message)
+    except compose.QualityError as e:
+        _fail(job, e.code, e.message, e.metrics)
+    except Exception as e:  # never log payloads or image bytes
+        log.exception("job %s crashed", job["id"]) if settings().environment != "production" else log.error("job %s crashed: %s", job["id"], type(e).__name__)
         try:
-            run(job)
-        except provider.ProviderError as e:
-            _fail(job, e.code, e.message)
-        except compose.QualityError as e:
-            _fail(job, e.code, e.message, e.metrics)
-        except Exception as e:  # never log payloads or image bytes
-            log.exception("job %s crashed", job["id"]) if settings().environment != "production" else log.error("job %s crashed: %s", job["id"], type(e).__name__)
-            try:
-                _fail(job, "internal", "Something went wrong while making this preview. Try again.")
-            except Exception:
-                log.error("could not record failure for job %s", job["id"])
-        log.info("job %s finished in %.1fs", job["id"], time.time() - t)
+            _fail(job, "internal", "Something went wrong while making this preview. Try again.")
+        except Exception:
+            log.error("could not record failure for job %s", job["id"])
+    log.info("job %s finished in %.1fs", job["id"], time.time() - t)
+
+
+def fail_stale():
+    """Jobs whose worker died, or that were queued and never started."""
+    for j in db.q("""update try_on_jobs set status='failed' where (status='running' and started_at < now() - interval '10 minutes')
+                     or (status='queued' and created_at < now() - interval '1 hour') returning *"""):
+        _fail(j, "timeout", "This preview took too long. Try again.")
 
 
 def cleanup():
@@ -107,9 +123,7 @@ def cleanup():
     expired = db.q("select id from photo_sessions where expires_at < now() limit 200")
     for r in expired:
         delete_session(r["id"])
-    # a worker that died mid-job
-    for j in db.q("select * from try_on_jobs where status='running' and started_at < now() - interval '15 minutes'"):
-        _fail(j, "timeout", "This preview took too long. Try again.")
+    fail_stale()
     # guests who never came back
     guests = db.q("""select id from users u where is_guest and last_seen_at < now() - make_interval(days => %s)
                      and not exists (select 1 from photo_sessions p where p.user_id=u.id)""", settings().guest_token_days)
@@ -138,6 +152,8 @@ def _cleaner():
 
 def start():
     _stop.clear()
+    if settings().worker_mode == "request":
+        return
     for fn in [_worker] * settings().tryon_workers + [_cleaner]:
         t = threading.Thread(target=fn, daemon=True)
         t.start()

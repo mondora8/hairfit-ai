@@ -1,6 +1,6 @@
 'use client';
 import Link from 'next/link';
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useApp } from '@/components/app-context';
 import { BarberCardButton, Compare, Dialog, Empty, Icon, Loading, Notice, SaveButton } from '@/components/ui';
 import { api, message, saveBlob, shareBlob } from '@/lib/api';
@@ -37,6 +37,20 @@ export default function TryOn() {
     }, 1500);
     return () => clearInterval(t);
   }, [live]);
+
+  // On serverless hosting nothing works in the background, so this page holds a request open for each queued preview.
+  const running = useRef(new Set<string>()), queued = jobs.filter(j => j.status === 'queued').map(j => j.id).join();
+  useEffect(() => {
+    if (!config?.tryon.run_in_request || !queued) return;
+    const start = () => queued.split(',').forEach(id => {
+      if (running.current.has(id)) return;
+      running.current.add(id);
+      api<Job>(`/tryons/${id}/run`, 'POST').then(j => setJobs(js => js.map(x => x.id === id ? j : x)), () => {}).finally(() => running.current.delete(id));
+    });
+    start();
+    const t = setInterval(start, 5000); // tries again if the request never got through
+    return () => clearInterval(t);
+  }, [queued, config]);
 
   const style = styles.find(s => s.slug === slug), mine = useMemo(() => jobs.filter(j => j.style === slug), [jobs, slug]);
   const job = mine.find(j => j.id === jobId) ?? mine[0], working = job && (job.status === 'queued' || job.status === 'running');

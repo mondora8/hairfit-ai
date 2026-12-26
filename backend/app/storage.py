@@ -55,6 +55,26 @@ class SupabaseStorage:
         self.http.request("DELETE", f"/object/{self.bucket}", json={"prefixes": [path]}).raise_for_status()
 
 
+class VercelBlobStorage:
+    """A private Vercel Blob store. Objects can only be read with the server's token."""
+
+    def __init__(self):
+        from vercel.blob import sync
+        self.blob = sync
+
+    def put(self, path: str, data: bytes):
+        self.blob.put_blob(path, data, access="private", content_type="image/jpeg", allow_overwrite=True, cache_control_max_age=60)
+
+    def get(self, path: str) -> bytes | None:
+        try:
+            return bytes(self.blob.get_blob(path, access="private").body)
+        except self.blob.BlobNotFoundError:
+            return None
+
+    def delete(self, path: str):
+        self.blob.delete_blob(path)
+
+
 _store = None
 
 
@@ -62,7 +82,7 @@ def store():
     global _store
     if _store is None:
         s = settings()
-        _store = SupabaseStorage() if s.storage_mode == "supabase" else LocalStorage(s.storage_dir)
+        _store = {"supabase": SupabaseStorage, "vercel_blob": VercelBlobStorage}.get(s.storage_mode, lambda: LocalStorage(s.storage_dir))()
     return _store
 
 

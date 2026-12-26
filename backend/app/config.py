@@ -22,7 +22,7 @@ class Settings(BaseSettings):
     supabase_service_role_key: str = ""
     supabase_jwt_secret: str = ""  # only for projects that still sign with the legacy shared secret
 
-    storage_mode: str = "local"  # local | supabase
+    storage_mode: str = "local"  # local | supabase | vercel_blob (reads BLOB_READ_WRITE_TOKEN)
     storage_dir: Path = ROOT / ".storage"
     storage_bucket: str = "hairfit-private"
 
@@ -34,6 +34,8 @@ class Settings(BaseSettings):
     tryon_timeout_s: int = 150
     tryon_attempts: int = 2  # paid calls per preview, at most: a second one only if the first fails quality checks
     tryon_workers: int = 2
+    worker_mode: str = "threads"  # threads: always-on server. request: serverless, where work only happens during a request
+    cron_secret: str = ""  # lets the scheduler call /api/cron/cleanup
 
     guest_tryons_per_day: int = 3
     user_tryons_per_day: int = 15
@@ -57,11 +59,13 @@ class Settings(BaseSettings):
             if self.app_secret.startswith("dev-only") or len(self.app_secret) < 32:
                 raise ValueError("APP_SECRET must be a random string of 32+ characters in production")
             if self.storage_mode == "local":
-                raise ValueError("STORAGE_MODE=local is for development; use supabase in production")
+                raise ValueError("STORAGE_MODE=local is for development; use supabase or vercel_blob in production")
         if "supabase" in (self.auth_mode, self.storage_mode) and not self.supabase_url:
             raise ValueError("SUPABASE_URL is required for supabase auth or storage")
         if self.storage_mode == "supabase" and not self.supabase_service_role_key:
             raise ValueError("SUPABASE_SERVICE_ROLE_KEY is required for supabase storage")
+        if self.environment == "production" and self.worker_mode == "request" and len(self.cron_secret) < 16:
+            raise ValueError("CRON_SECRET (16+ characters) is required when WORKER_MODE=request, or photos would never be cleaned up")
         return self
 
 

@@ -1,3 +1,4 @@
+import hmac
 import logging
 import re
 from contextlib import asynccontextmanager
@@ -83,11 +84,20 @@ def health():
     return {"ok": True}
 
 
+@app.get("/api/cron/cleanup", include_in_schema=False)
+def cron_cleanup(request: Request):
+    """Called on a schedule where no background thread can run."""
+    secret = settings().cron_secret
+    if not secret or not hmac.compare_digest(request.headers.get("authorization", "").encode(), f"Bearer {secret}".encode()):
+        raise err(401, "unauthorised", "Not allowed.")
+    return {"expired": jobs.cleanup()}
+
+
 @app.get("/api/config")
 def config():
     s = settings()
     return dict(auth_mode=s.auth_mode, supabase_url=s.supabase_url, supabase_anon_key=s.supabase_anon_key,
-                tryon=dict(ready=s.tryon_ready, provider=s.tryon_provider_label if s.tryon_ready else None,
+                tryon=dict(ready=s.tryon_ready, run_in_request=s.worker_mode == "request", provider=s.tryon_provider_label if s.tryon_ready else None,
                            guest_limit=s.guest_tryons_per_day, user_limit=s.user_tryons_per_day),
                 max_upload_mb=s.max_upload_mb, retention_hours=s.retention_hours, consent_version=CONSENT_VERSION)
 
@@ -407,6 +417,7 @@ def create_tryon(sid: str, t: TryOn, request: Request, u=Depends(current_user)):
         if not t.consent:
             raise err(422, "consent_required", "Please agree to send your photo to the image service first.")
         db.q("update photo_sessions set tryon_consent_at=now(), tryon_consent_provider=%s where id=%s", st.tryon_provider_label, s["id"])
+    jobs.fail_stale()
     if db.one("select count(*) n from try_on_jobs where user_id=%s and status in ('queued','running')", u["id"])["n"] >= 2:
         raise err(429, "busy", "You already have two previews in progress. Wait for one to finish.")
     limit = st.guest_tryons_per_day if u["is_guest"] else st.user_tryons_per_day
@@ -439,6 +450,21 @@ def own_job(jid, u):
 @app.get("/api/tryons/{jid}")
 def get_tryon(jid: str, u=Depends(current_user)):
     return job_out(own_job(jid, u), True)
+
+
+@app.post("/api/tryons/{jid}/run")
+def run_tryon(jid: str, u=Depends(current_user)):
+    """Serverless hosting has no background worker, so the browser holds this request open while the preview is made.
+    Safe to repeat: a job can only be claimed once."""
+    j = own_job(jid, u)
+    if settings().worker_mode == "request":
+        claimed = jobs.claim(j["id"])
+        if claimed:
+            jobs.process(claimed)
+    j = db.one("select * from try_on_jobs where id=%s", j["id"])
+    if not j:
+        raise err(404, "job_gone", "This preview has been deleted or has expired.")
+    return job_out(j, True)
 
 
 @app.delete("/api/tryons/{jid}")
