@@ -90,7 +90,9 @@ def cron_cleanup(request: Request):
     secret = settings().cron_secret
     if not secret or not hmac.compare_digest(request.headers.get("authorization", "").encode(), f"Bearer {secret}".encode()):
         raise err(401, "unauthorised", "Not allowed.")
-    return {"expired": jobs.cleanup()}
+    n = jobs.cleanup()
+    log.info("scheduled cleanup ran, %s expired photos removed", n)  # the only sign that the schedule works
+    return {"expired": n}
 
 
 @app.get("/api/config")
