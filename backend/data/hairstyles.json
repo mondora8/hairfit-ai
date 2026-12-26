@@ -1,0 +1,1909 @@
+[
+ {
+  "slug": "low-taper-fade",
+  "name": "Low Taper Fade",
+  "audience": "men",
+  "category": "fade",
+  "description": "Length stays full through the sides and only fades out in the last inch above the ear and neckline.",
+  "fade_type": "taper",
+  "fade_height": "low",
+  "top_mm": [
+   30,
+   70
+  ],
+  "sides_mm": [
+   6,
+   16
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.7,
+   "square": 0.8,
+   "oblong": 0.8,
+   "heart": 0.85,
+   "diamond": 0.9,
+   "triangle": 0.7
+  },
+  "textures": {
+   "straight": 0.9,
+   "wavy": 0.95,
+   "curly": 0.95,
+   "coily": 0.9
+  },
+  "min_length_mm": 25,
+  "geometry": {
+   "height": 0.45,
+   "width": 0.5,
+   "fringe": 0.25
+  },
+  "hairline_note": "Leaves the temple area full, so an uneven hairline stays soft.",
+  "receding_fit": 0.7,
+  "maintenance": "low",
+  "visit_weeks": [
+   3,
+   5
+  ],
+  "routine": "Work a pea of product through towel-dried hair and push it into place.",
+  "products": [
+   "matte cream",
+   "light curl cream for curls"
+  ],
+  "barber_instructions": "Low taper: start the fade just above the ear and at the nape only. Keep the sides scissor-length above that and blend, no hard line.",
+  "tags": [
+   "professional",
+   "low-maintenance",
+   "longer-top"
+  ],
+  "prompt": "a low taper fade: hair kept fuller on top and sides, tapering to skin only just above the ears and at the nape"
+ },
+ {
+  "slug": "mid-fade",
+  "name": "Mid Fade",
+  "audience": "men",
+  "category": "fade",
+  "description": "The blend starts halfway up the side, giving clear contrast without exposing the whole head shape.",
+  "fade_type": "fade",
+  "fade_height": "mid",
+  "top_mm": [
+   25,
+   60
+  ],
+  "sides_mm": [
+   1,
+   9
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.85,
+   "square": 0.9,
+   "oblong": 0.6,
+   "heart": 0.75,
+   "diamond": 0.7,
+   "triangle": 0.7
+  },
+  "textures": {
+   "straight": 0.95,
+   "wavy": 0.95,
+   "curly": 0.9,
+   "coily": 0.9
+  },
+  "min_length_mm": 20,
+  "geometry": {
+   "height": 0.5,
+   "width": 0.25,
+   "fringe": 0.2
+  },
+  "hairline_note": "Tidies the temples; ask for the corner to be left natural if it is receding.",
+  "receding_fit": 0.6,
+  "maintenance": "medium",
+  "visit_weeks": [
+   2,
+   3
+  ],
+  "routine": "Blow-dry upward for a minute, then finish with matte paste.",
+  "products": [
+   "matte paste"
+  ],
+  "barber_instructions": "Mid fade: start the blend level with the temple, 0.5 at the bottom up to a 3 guard, then blend into the top.",
+  "tags": [
+   "professional",
+   "trendy",
+   "short"
+  ],
+  "prompt": "a mid fade: sides blending from near-skin at the ear to short hair at temple height, with a neat short-to-medium top"
+ },
+ {
+  "slug": "high-fade",
+  "name": "High Fade",
+  "audience": "men",
+  "category": "fade",
+  "description": "The sides are taken down close to the top corner for a strong, high-contrast outline.",
+  "fade_type": "fade",
+  "fade_height": "high",
+  "top_mm": [
+   20,
+   60
+  ],
+  "sides_mm": [
+   0,
+   6
+  ],
+  "face_shapes": {
+   "oval": 0.9,
+   "round": 1,
+   "square": 0.75,
+   "oblong": 0.35,
+   "heart": 0.55,
+   "diamond": 0.45,
+   "triangle": 0.6
+  },
+  "textures": {
+   "straight": 0.9,
+   "wavy": 0.9,
+   "curly": 0.95,
+   "coily": 0.95
+  },
+  "min_length_mm": 15,
+  "geometry": {
+   "height": 0.6,
+   "width": 0.08,
+   "fringe": 0.15
+  },
+  "hairline_note": "Removes thin temple corners entirely, which can look cleaner than leaving them.",
+  "receding_fit": 0.75,
+  "maintenance": "high",
+  "visit_weeks": [
+   1,
+   2
+  ],
+  "routine": "Style the top with a little paste; the sides need nothing but regular visits.",
+  "products": [
+   "matte clay"
+  ],
+  "barber_instructions": "High fade: take the blend up to just below the parietal ridge. Keep the top corner square.",
+  "tags": [
+   "trendy",
+   "short"
+  ],
+  "prompt": "a high fade: sides cut very close all the way up to near the top of the head, strong contrast with the top"
+ },
+ {
+  "slug": "skin-fade",
+  "name": "Skin Fade",
+  "audience": "men",
+  "category": "fade",
+  "description": "Fades to bare skin at the bottom with a smooth gradient into the top. Crisp when fresh.",
+  "fade_type": "skin",
+  "fade_height": "mid",
+  "top_mm": [
+   20,
+   60
+  ],
+  "sides_mm": [
+   0,
+   7
+  ],
+  "face_shapes": {
+   "oval": 0.95,
+   "round": 0.9,
+   "square": 0.9,
+   "oblong": 0.5,
+   "heart": 0.7,
+   "diamond": 0.6,
+   "triangle": 0.65
+  },
+  "textures": {
+   "straight": 0.95,
+   "wavy": 0.95,
+   "curly": 0.95,
+   "coily": 0.95
+  },
+  "min_length_mm": 15,
+  "geometry": {
+   "height": 0.5,
+   "width": 0.15,
+   "fringe": 0.2
+  },
+  "hairline_note": "The clean skin edge draws attention to the outline, so keep the hairline natural if it is uneven.",
+  "receding_fit": 0.6,
+  "maintenance": "high",
+  "visit_weeks": [
+   1,
+   2
+  ],
+  "routine": "Moisturise the faded skin and style the top as usual.",
+  "products": [
+   "matte paste",
+   "light moisturiser"
+  ],
+  "barber_instructions": "Skin fade: foil or zero at the bottom, no visible line, blended to a 2 guard at the temple and into the top.",
+  "tags": [
+   "trendy",
+   "short"
+  ],
+  "prompt": "a skin fade: bare skin around the ears and nape with a seamless gradient up into a short textured top"
+ },
+ {
+  "slug": "burst-fade",
+  "name": "Burst Fade",
+  "audience": "men",
+  "category": "fade",
+  "description": "The fade curves around the ear in a semicircle and leaves length at the back.",
+  "fade_type": "burst",
+  "fade_height": "mid",
+  "top_mm": [
+   25,
+   70
+  ],
+  "sides_mm": [
+   0,
+   10
+  ],
+  "face_shapes": {
+   "oval": 0.9,
+   "round": 0.85,
+   "square": 0.8,
+   "oblong": 0.6,
+   "heart": 0.8,
+   "diamond": 0.7,
+   "triangle": 0.7
+  },
+  "textures": {
+   "straight": 0.75,
+   "wavy": 0.85,
+   "curly": 1,
+   "coily": 1
+  },
+  "min_length_mm": 25,
+  "geometry": {
+   "height": 0.6,
+   "width": 0.25,
+   "fringe": 0.2
+  },
+  "hairline_note": "Works with most hairlines because the front corner is left alone.",
+  "receding_fit": 0.6,
+  "maintenance": "high",
+  "visit_weeks": [
+   2,
+   3
+  ],
+  "routine": "Refresh texture on top with a sponge or curl cream.",
+  "products": [
+   "curl cream",
+   "hair sponge"
+  ],
+  "barber_instructions": "Burst fade: arc the fade around the ear only, skin at the centre, and leave the nape longer.",
+  "tags": [
+   "trendy"
+  ],
+  "prompt": "a burst fade: a semicircular fade radiating around each ear, with fuller hair on top and down the back"
+ },
+ {
+  "slug": "drop-fade",
+  "name": "Drop Fade",
+  "audience": "men",
+  "category": "fade",
+  "description": "The fade line drops behind the ear, following the natural curve of the head.",
+  "fade_type": "drop",
+  "fade_height": "mid",
+  "top_mm": [
+   20,
+   60
+  ],
+  "sides_mm": [
+   0,
+   8
+  ],
+  "face_shapes": {
+   "oval": 0.95,
+   "round": 0.85,
+   "square": 0.9,
+   "oblong": 0.65,
+   "heart": 0.75,
+   "diamond": 0.75,
+   "triangle": 0.7
+  },
+  "textures": {
+   "straight": 0.9,
+   "wavy": 0.9,
+   "curly": 0.95,
+   "coily": 1
+  },
+  "min_length_mm": 15,
+  "geometry": {
+   "height": 0.5,
+   "width": 0.22,
+   "fringe": 0.2
+  },
+  "hairline_note": "Keeps fullness at the back of the crown.",
+  "receding_fit": 0.6,
+  "maintenance": "high",
+  "visit_weeks": [
+   2,
+   3
+  ],
+  "routine": "Light styling cream or waves pomade on top.",
+  "products": [
+   "styling cream"
+  ],
+  "barber_instructions": "Drop fade: start mid at the temple and let the line drop behind the ear to a low nape.",
+  "tags": [
+   "trendy",
+   "short"
+  ],
+  "prompt": "a drop fade: the fade line arcs down behind the ear, with a short neat top"
+ },
+ {
+  "slug": "temple-fade",
+  "name": "Temple Fade",
+  "audience": "men",
+  "category": "fade",
+  "description": "A small, precise fade at the temples and sideburns. The rest of the cut keeps its length.",
+  "fade_type": "temple",
+  "fade_height": "low",
+  "top_mm": [
+   25,
+   70
+  ],
+  "sides_mm": [
+   8,
+   18
+  ],
+  "face_shapes": {
+   "oval": 0.95,
+   "round": 0.65,
+   "square": 0.75,
+   "oblong": 0.8,
+   "heart": 0.8,
+   "diamond": 0.85,
+   "triangle": 0.65
+  },
+  "textures": {
+   "straight": 0.7,
+   "wavy": 0.8,
+   "curly": 0.95,
+   "coily": 1
+  },
+  "min_length_mm": 20,
+  "geometry": {
+   "height": 0.4,
+   "width": 0.55,
+   "fringe": 0.2
+  },
+  "hairline_note": "The edge at the temple is the feature, so it suits a strong hairline best.",
+  "receding_fit": 0.3,
+  "maintenance": "medium",
+  "visit_weeks": [
+   2,
+   3
+  ],
+  "routine": "Keep curls moisturised and the front edge brushed.",
+  "products": [
+   "curl cream",
+   "edge brush"
+  ],
+  "barber_instructions": "Temple fade only: fade the sideburn and temple corner to skin over about an inch. Leave the sides full.",
+  "tags": [
+   "professional",
+   "longer-top"
+  ],
+  "prompt": "a temple fade (temp fade): only the temples and sideburns faded to skin, crisp front edges, fuller hair elsewhere"
+ },
+ {
+  "slug": "bald-fade",
+  "name": "Bald Fade",
+  "audience": "men",
+  "category": "fade",
+  "description": "Shaved clean around the sides and back, blending into a very short top.",
+  "fade_type": "bald",
+  "fade_height": "high",
+  "top_mm": [
+   6,
+   25
+  ],
+  "sides_mm": [
+   0,
+   4
+  ],
+  "face_shapes": {
+   "oval": 0.95,
+   "round": 0.8,
+   "square": 0.9,
+   "oblong": 0.55,
+   "heart": 0.6,
+   "diamond": 0.55,
+   "triangle": 0.6
+  },
+  "textures": {
+   "straight": 0.9,
+   "wavy": 0.9,
+   "curly": 0.95,
+   "coily": 1
+  },
+  "min_length_mm": 6,
+  "geometry": {
+   "height": 0.2,
+   "width": 0.02,
+   "fringe": 0.05
+  },
+  "hairline_note": "One of the better options for a receding hairline because it lowers the contrast.",
+  "receding_fit": 0.95,
+  "maintenance": "high",
+  "visit_weeks": [
+   1,
+   2
+  ],
+  "routine": "Almost none. Moisturise the scalp and use SPF outdoors.",
+  "products": [
+   "scalp moisturiser",
+   "SPF"
+  ],
+  "barber_instructions": "Bald fade: razor the bottom, high blend into a 2 or 3 on top.",
+  "tags": [
+   "short",
+   "low-maintenance"
+  ],
+  "prompt": "a bald fade: razor-clean sides and back blending high into a very short cropped top"
+ },
+ {
+  "slug": "textured-crop",
+  "name": "Textured Crop",
+  "audience": "men",
+  "category": "modern",
+  "description": "Short, choppy layers pushed forward over a faded side. Easy to wear and forgiving.",
+  "fade_type": "fade",
+  "fade_height": "mid",
+  "top_mm": [
+   25,
+   50
+  ],
+  "sides_mm": [
+   1,
+   9
+  ],
+  "face_shapes": {
+   "oval": 0.95,
+   "round": 0.65,
+   "square": 0.85,
+   "oblong": 0.95,
+   "heart": 0.85,
+   "diamond": 0.85,
+   "triangle": 0.7
+  },
+  "textures": {
+   "straight": 1,
+   "wavy": 1,
+   "curly": 0.75,
+   "coily": 0.3
+  },
+  "min_length_mm": 25,
+  "geometry": {
+   "height": 0.3,
+   "width": 0.2,
+   "fringe": 0.65
+  },
+  "hairline_note": "The forward fringe softens a high or receding hairline.",
+  "receding_fit": 0.9,
+  "maintenance": "low",
+  "visit_weeks": [
+   3,
+   4
+  ],
+  "routine": "Rough-dry forward, then scrunch in matte clay.",
+  "products": [
+   "matte clay",
+   "sea salt spray"
+  ],
+  "barber_instructions": "Textured crop: point-cut the top to 3-4 cm, choppy fringe above the brows, mid fade on the sides.",
+  "tags": [
+   "trendy",
+   "low-maintenance",
+   "short"
+  ],
+  "prompt": "a textured crop: short choppy matte layers brushed forward to a broken fringe, mid-faded sides"
+ },
+ {
+  "slug": "french-crop",
+  "name": "French Crop",
+  "audience": "men",
+  "category": "modern",
+  "description": "A blunt, short fringe over tight sides. Cleaner and more graphic than the textured crop.",
+  "fade_type": "fade",
+  "fade_height": "mid",
+  "top_mm": [
+   15,
+   35
+  ],
+  "sides_mm": [
+   1,
+   8
+  ],
+  "face_shapes": {
+   "oval": 0.9,
+   "round": 0.5,
+   "square": 0.75,
+   "oblong": 1,
+   "heart": 0.8,
+   "diamond": 0.85,
+   "triangle": 0.65
+  },
+  "textures": {
+   "straight": 1,
+   "wavy": 0.95,
+   "curly": 0.7,
+   "coily": 0.5
+  },
+  "min_length_mm": 18,
+  "geometry": {
+   "height": 0.15,
+   "width": 0.2,
+   "fringe": 0.8
+  },
+  "hairline_note": "Covers the front hairline, so it is a strong choice for recession at the corners.",
+  "receding_fit": 0.95,
+  "maintenance": "low",
+  "visit_weeks": [
+   3,
+   4
+  ],
+  "routine": "Comb forward. A little matte powder is enough.",
+  "products": [
+   "matte powder"
+  ],
+  "barber_instructions": "French crop: 2 cm on top, straight fringe across the upper forehead, 1 to 2 guard faded sides.",
+  "tags": [
+   "low-maintenance",
+   "short",
+   "professional"
+  ],
+  "prompt": "a French crop: very short top combed forward with a straight blunt fringe high on the forehead, tightly faded sides"
+ },
+ {
+  "slug": "modern-quiff",
+  "name": "Modern Quiff",
+  "audience": "men",
+  "category": "modern",
+  "description": "Volume lifted up and back from the front, with neatly tapered sides.",
+  "fade_type": "taper",
+  "fade_height": "mid",
+  "top_mm": [
+   60,
+   100
+  ],
+  "sides_mm": [
+   6,
+   14
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.95,
+   "square": 0.85,
+   "oblong": 0.35,
+   "heart": 0.6,
+   "diamond": 0.7,
+   "triangle": 0.8
+  },
+  "textures": {
+   "straight": 0.95,
+   "wavy": 1,
+   "curly": 0.7,
+   "coily": 0.15
+  },
+  "min_length_mm": 60,
+  "geometry": {
+   "height": 0.9,
+   "width": 0.3,
+   "fringe": 0
+  },
+  "hairline_note": "Shows the whole hairline, so it needs reasonable density at the front.",
+  "receding_fit": 0.3,
+  "maintenance": "high",
+  "visit_weeks": [
+   3,
+   4
+  ],
+  "routine": "Blow-dry the front up and back with a round brush, then set with a medium-hold product.",
+  "products": [
+   "pre-styler",
+   "matte clay",
+   "hairspray"
+  ],
+  "barber_instructions": "Modern quiff: 7-9 cm at the front, shorter through the crown, tapered sides, no disconnection.",
+  "tags": [
+   "professional",
+   "trendy",
+   "longer-top"
+  ],
+  "prompt": "a modern quiff: voluminous hair swept up and back from the forehead, tapered sides"
+ },
+ {
+  "slug": "slick-back",
+  "name": "Slick Back",
+  "audience": "men",
+  "category": "modern",
+  "description": "Longer top combed straight back with a smooth finish.",
+  "fade_type": "taper",
+  "fade_height": "low",
+  "top_mm": [
+   80,
+   130
+  ],
+  "sides_mm": [
+   9,
+   25
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.65,
+   "square": 0.9,
+   "oblong": 0.55,
+   "heart": 0.55,
+   "diamond": 0.7,
+   "triangle": 0.75
+  },
+  "textures": {
+   "straight": 1,
+   "wavy": 0.9,
+   "curly": 0.4,
+   "coily": 0.1
+  },
+  "min_length_mm": 80,
+  "geometry": {
+   "height": 0.4,
+   "width": 0.4,
+   "fringe": 0
+  },
+  "hairline_note": "Exposes the hairline fully; a deep recession will be visible.",
+  "receding_fit": 0.25,
+  "maintenance": "medium",
+  "visit_weeks": [
+   4,
+   6
+  ],
+  "routine": "Comb pomade through damp hair, straight back, and let it dry.",
+  "products": [
+   "water-based pomade",
+   "comb"
+  ],
+  "barber_instructions": "Slick back: leave 10 cm or more on top, tapered sides, enough weight at the crown to lie flat.",
+  "tags": [
+   "professional",
+   "longer-top"
+  ],
+  "prompt": "a slick back: medium-length hair combed smoothly straight back from the forehead with slight sheen, tapered sides"
+ },
+ {
+  "slug": "curly-fringe",
+  "name": "Curly Fringe",
+  "audience": "men",
+  "category": "modern",
+  "description": "Natural curls left long at the front over a clean fade.",
+  "fade_type": "fade",
+  "fade_height": "mid",
+  "top_mm": [
+   60,
+   110
+  ],
+  "sides_mm": [
+   1,
+   10
+  ],
+  "face_shapes": {
+   "oval": 0.9,
+   "round": 0.55,
+   "square": 0.8,
+   "oblong": 1,
+   "heart": 0.85,
+   "diamond": 0.9,
+   "triangle": 0.7
+  },
+  "textures": {
+   "straight": 0.1,
+   "wavy": 0.55,
+   "curly": 1,
+   "coily": 0.6
+  },
+  "min_length_mm": 55,
+  "geometry": {
+   "height": 0.45,
+   "width": 0.2,
+   "fringe": 0.85
+  },
+  "hairline_note": "Curls falling forward disguise a high forehead or uneven corners.",
+  "receding_fit": 0.85,
+  "maintenance": "medium",
+  "visit_weeks": [
+   3,
+   5
+  ],
+  "routine": "Curl cream on wet hair, diffuse or air-dry, and don't brush it out.",
+  "products": [
+   "curl cream",
+   "diffuser"
+  ],
+  "barber_instructions": "Curly fringe: cut the curls dry, keep the front longest, mid fade on the sides.",
+  "tags": [
+   "trendy",
+   "longer-top"
+  ],
+  "prompt": "a curly fringe: defined natural curls on top falling onto the forehead, mid-faded sides"
+ },
+ {
+  "slug": "caesar-cut",
+  "name": "Caesar Cut",
+  "audience": "men",
+  "category": "modern",
+  "description": "One short length all over the top with a small, straight fringe.",
+  "fade_type": "taper",
+  "fade_height": "low",
+  "top_mm": [
+   10,
+   22
+  ],
+  "sides_mm": [
+   5,
+   12
+  ],
+  "face_shapes": {
+   "oval": 0.9,
+   "round": 0.5,
+   "square": 0.8,
+   "oblong": 0.95,
+   "heart": 0.75,
+   "diamond": 0.8,
+   "triangle": 0.65
+  },
+  "textures": {
+   "straight": 1,
+   "wavy": 0.9,
+   "curly": 0.7,
+   "coily": 0.7
+  },
+  "min_length_mm": 10,
+  "geometry": {
+   "height": 0.08,
+   "width": 0.35,
+   "fringe": 0.7
+  },
+  "hairline_note": "Designed around a high hairline and still one of the best choices for it.",
+  "receding_fit": 1,
+  "maintenance": "low",
+  "visit_weeks": [
+   3,
+   5
+  ],
+  "routine": "Brush forward. No product needed.",
+  "products": [
+   "light matte cream"
+  ],
+  "barber_instructions": "Caesar: 4 to 6 guard on top brushed forward, fringe cut straight, sides a guard or two shorter.",
+  "tags": [
+   "low-maintenance",
+   "short",
+   "professional"
+  ],
+  "prompt": "a Caesar cut: uniform short hair with a small straight horizontal fringe"
+ },
+ {
+  "slug": "undercut",
+  "name": "Undercut",
+  "audience": "men",
+  "category": "modern",
+  "description": "One short length on the sides with a clear step up to a long top.",
+  "fade_type": "undercut",
+  "fade_height": "high",
+  "top_mm": [
+   80,
+   130
+  ],
+  "sides_mm": [
+   3,
+   9
+  ],
+  "face_shapes": {
+   "oval": 0.95,
+   "round": 0.85,
+   "square": 0.75,
+   "oblong": 0.35,
+   "heart": 0.6,
+   "diamond": 0.55,
+   "triangle": 0.65
+  },
+  "textures": {
+   "straight": 1,
+   "wavy": 0.95,
+   "curly": 0.7,
+   "coily": 0.25
+  },
+  "min_length_mm": 75,
+  "geometry": {
+   "height": 0.65,
+   "width": 0.08,
+   "fringe": 0.1
+  },
+  "hairline_note": "Needs density at the front if worn back; can be worn forward instead.",
+  "receding_fit": 0.35,
+  "maintenance": "medium",
+  "visit_weeks": [
+   3,
+   4
+  ],
+  "routine": "Blow-dry and set with clay, either back or to the side.",
+  "products": [
+   "matte clay"
+  ],
+  "barber_instructions": "Undercut: single guard (2 or 3) on the sides up to the ridge, disconnected from a 10 cm top.",
+  "tags": [
+   "trendy",
+   "longer-top"
+  ],
+  "prompt": "a disconnected undercut: uniformly short sides with a sharp step to long hair on top swept back"
+ },
+ {
+  "slug": "pompadour",
+  "name": "Pompadour",
+  "audience": "men",
+  "category": "modern",
+  "description": "High, rounded volume rolled back from the forehead.",
+  "fade_type": "taper",
+  "fade_height": "mid",
+  "top_mm": [
+   90,
+   140
+  ],
+  "sides_mm": [
+   6,
+   14
+  ],
+  "face_shapes": {
+   "oval": 0.95,
+   "round": 0.95,
+   "square": 0.85,
+   "oblong": 0.2,
+   "heart": 0.5,
+   "diamond": 0.6,
+   "triangle": 0.8
+  },
+  "textures": {
+   "straight": 1,
+   "wavy": 0.9,
+   "curly": 0.45,
+   "coily": 0.15
+  },
+  "min_length_mm": 90,
+  "geometry": {
+   "height": 1,
+   "width": 0.3,
+   "fringe": 0
+  },
+  "hairline_note": "Asks for a strong, dense front hairline.",
+  "receding_fit": 0.1,
+  "maintenance": "high",
+  "visit_weeks": [
+   2,
+   4
+  ],
+  "routine": "Blow-dry over a round brush and set with pomade. Expect ten minutes a day.",
+  "products": [
+   "pomade",
+   "round brush",
+   "hairspray"
+  ],
+  "barber_instructions": "Pompadour: 10-13 cm at the front graduating shorter to the crown, tapered sides.",
+  "tags": [
+   "longer-top",
+   "professional"
+  ],
+  "prompt": "a pompadour: high rounded volume rolled up and back from the forehead, polished finish, tapered sides"
+ },
+ {
+  "slug": "comb-over",
+  "name": "Comb Over",
+  "audience": "men",
+  "category": "modern",
+  "description": "Top swept to one side over a fade, with or without a defined part.",
+  "fade_type": "fade",
+  "fade_height": "low",
+  "top_mm": [
+   50,
+   90
+  ],
+  "sides_mm": [
+   2,
+   12
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.85,
+   "square": 0.95,
+   "oblong": 0.6,
+   "heart": 0.75,
+   "diamond": 0.75,
+   "triangle": 0.8
+  },
+  "textures": {
+   "straight": 1,
+   "wavy": 0.95,
+   "curly": 0.5,
+   "coily": 0.15
+  },
+  "min_length_mm": 45,
+  "geometry": {
+   "height": 0.5,
+   "width": 0.3,
+   "fringe": 0.15
+  },
+  "hairline_note": "Sweeping across can hide one recessed corner. Avoid it as cover for wide thinning.",
+  "receding_fit": 0.5,
+  "maintenance": "medium",
+  "visit_weeks": [
+   3,
+   4
+  ],
+  "routine": "Part on damp hair, comb across, finish with light pomade.",
+  "products": [
+   "light pomade",
+   "comb"
+  ],
+  "barber_instructions": "Comb over: 6-8 cm on top, natural part, low fade. Hard part only if I ask.",
+  "tags": [
+   "professional",
+   "longer-top"
+  ],
+  "prompt": "a comb over fade: hair on top combed neatly across to one side from a natural side part, low fade"
+ },
+ {
+  "slug": "ivy-league",
+  "name": "Ivy League",
+  "audience": "men",
+  "category": "modern",
+  "description": "A longer crew cut with just enough at the front to part.",
+  "fade_type": "taper",
+  "fade_height": "low",
+  "top_mm": [
+   25,
+   45
+  ],
+  "sides_mm": [
+   6,
+   12
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.75,
+   "square": 0.95,
+   "oblong": 0.8,
+   "heart": 0.8,
+   "diamond": 0.8,
+   "triangle": 0.8
+  },
+  "textures": {
+   "straight": 1,
+   "wavy": 0.95,
+   "curly": 0.55,
+   "coily": 0.3
+  },
+  "min_length_mm": 25,
+  "geometry": {
+   "height": 0.3,
+   "width": 0.4,
+   "fringe": 0.15
+  },
+  "hairline_note": "Short enough that mild recession looks deliberate.",
+  "receding_fit": 0.7,
+  "maintenance": "low",
+  "visit_weeks": [
+   3,
+   5
+  ],
+  "routine": "Side-sweep the front with a little cream.",
+  "products": [
+   "light cream"
+  ],
+  "barber_instructions": "Ivy League: 3-4 cm at the front tapering shorter to the crown, scissor-tapered sides.",
+  "tags": [
+   "professional",
+   "low-maintenance",
+   "short"
+  ],
+  "prompt": "an Ivy League haircut: short tapered classic cut with slightly longer front side-swept"
+ },
+ {
+  "slug": "short-afro",
+  "name": "Short Afro",
+  "audience": "men",
+  "category": "afro",
+  "description": "Even, rounded natural shape kept close to the head.",
+  "fade_type": "none",
+  "fade_height": "none",
+  "top_mm": [
+   15,
+   40
+  ],
+  "sides_mm": [
+   12,
+   30
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.6,
+   "square": 0.75,
+   "oblong": 0.8,
+   "heart": 0.85,
+   "diamond": 0.95,
+   "triangle": 0.8
+  },
+  "textures": {
+   "straight": 0,
+   "wavy": 0,
+   "curly": 0.45,
+   "coily": 1
+  },
+  "min_length_mm": 15,
+  "geometry": {
+   "height": 0.4,
+   "width": 0.7,
+   "fringe": 0.1
+  },
+  "hairline_note": "A soft natural front edge avoids drawing a line where hair is thinner.",
+  "receding_fit": 0.6,
+  "maintenance": "low",
+  "visit_weeks": [
+   3,
+   5
+  ],
+  "routine": "Moisturise, pick out lightly, pat into shape.",
+  "products": [
+   "leave-in conditioner",
+   "afro pick"
+  ],
+  "barber_instructions": "Short afro: shape it round and even at 2-3 cm with clippers over comb. Light edge-up only.",
+  "tags": [
+   "low-maintenance",
+   "short",
+   "professional"
+  ],
+  "prompt": "a short afro: evenly rounded, dense natural coily hair close to the head"
+ },
+ {
+  "slug": "afro-taper",
+  "name": "Afro Taper",
+  "audience": "men",
+  "category": "afro",
+  "description": "Full natural top with tapered temples and nape.",
+  "fade_type": "taper",
+  "fade_height": "low",
+  "top_mm": [
+   30,
+   80
+  ],
+  "sides_mm": [
+   3,
+   20
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.8,
+   "square": 0.85,
+   "oblong": 0.7,
+   "heart": 0.85,
+   "diamond": 0.9,
+   "triangle": 0.75
+  },
+  "textures": {
+   "straight": 0,
+   "wavy": 0,
+   "curly": 0.6,
+   "coily": 1
+  },
+  "min_length_mm": 30,
+  "geometry": {
+   "height": 0.65,
+   "width": 0.45,
+   "fringe": 0.1
+  },
+  "hairline_note": "Tapered temples clean up thinner corners while the top keeps fullness.",
+  "receding_fit": 0.6,
+  "maintenance": "medium",
+  "visit_weeks": [
+   2,
+   4
+  ],
+  "routine": "Leave-in and curl cream, define with a sponge or fingers.",
+  "products": [
+   "leave-in conditioner",
+   "curl sponge"
+  ],
+  "barber_instructions": "Afro taper: keep 4-6 cm on top rounded, low taper at temples and nape.",
+  "tags": [
+   "professional",
+   "trendy",
+   "longer-top"
+  ],
+  "prompt": "an afro taper: fuller rounded natural afro on top with tapered temples and nape"
+ },
+ {
+  "slug": "high-top-fade",
+  "name": "High Top Fade",
+  "audience": "men",
+  "category": "afro",
+  "description": "Flat, sculpted height with tight sides.",
+  "fade_type": "fade",
+  "fade_height": "high",
+  "top_mm": [
+   60,
+   120
+  ],
+  "sides_mm": [
+   0,
+   6
+  ],
+  "face_shapes": {
+   "oval": 0.85,
+   "round": 1,
+   "square": 0.75,
+   "oblong": 0.15,
+   "heart": 0.5,
+   "diamond": 0.5,
+   "triangle": 0.65
+  },
+  "textures": {
+   "straight": 0,
+   "wavy": 0,
+   "curly": 0.4,
+   "coily": 1
+  },
+  "min_length_mm": 55,
+  "geometry": {
+   "height": 1,
+   "width": 0.05,
+   "fringe": 0.05
+  },
+  "hairline_note": "The square front corners rely on a full hairline.",
+  "receding_fit": 0.15,
+  "maintenance": "high",
+  "visit_weeks": [
+   1,
+   2
+  ],
+  "routine": "Pick out, then pat the top level. Expect frequent shape-ups.",
+  "products": [
+   "afro pick",
+   "holding spray"
+  ],
+  "barber_instructions": "High top: flat, level top at 7 cm or more with square corners, high skin fade.",
+  "tags": [
+   "trendy",
+   "longer-top"
+  ],
+  "prompt": "a high top fade: tall flat-topped sculpted natural hair with square corners, high skin-faded sides"
+ },
+ {
+  "slug": "sponge-twists",
+  "name": "Sponge Twists",
+  "audience": "men",
+  "category": "afro",
+  "description": "Small, defined coils made with a curl sponge, usually over a fade.",
+  "fade_type": "fade",
+  "fade_height": "mid",
+  "top_mm": [
+   20,
+   50
+  ],
+  "sides_mm": [
+   0,
+   8
+  ],
+  "face_shapes": {
+   "oval": 0.95,
+   "round": 0.85,
+   "square": 0.85,
+   "oblong": 0.7,
+   "heart": 0.85,
+   "diamond": 0.85,
+   "triangle": 0.7
+  },
+  "textures": {
+   "straight": 0,
+   "wavy": 0.05,
+   "curly": 0.6,
+   "coily": 1
+  },
+  "min_length_mm": 18,
+  "geometry": {
+   "height": 0.45,
+   "width": 0.2,
+   "fringe": 0.2
+  },
+  "hairline_note": "Texture at the front softens an uneven edge.",
+  "receding_fit": 0.65,
+  "maintenance": "medium",
+  "visit_weeks": [
+   2,
+   3
+  ],
+  "routine": "Dampen, apply curl cream, rotate the sponge for five minutes.",
+  "products": [
+   "curl sponge",
+   "curl cream"
+  ],
+  "barber_instructions": "Mid drop fade with 3 cm left on top for sponge twists. Clean edge-up.",
+  "tags": [
+   "trendy",
+   "short",
+   "low-maintenance"
+  ],
+  "prompt": "sponge twists: small defined coils on top made with a curl sponge, mid-faded sides"
+ },
+ {
+  "slug": "360-waves",
+  "name": "360 Waves",
+  "audience": "men",
+  "category": "afro",
+  "description": "Very short hair trained into ripples that circle the crown.",
+  "fade_type": "taper",
+  "fade_height": "low",
+  "top_mm": [
+   3,
+   10
+  ],
+  "sides_mm": [
+   2,
+   7
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.7,
+   "square": 0.95,
+   "oblong": 0.75,
+   "heart": 0.7,
+   "diamond": 0.7,
+   "triangle": 0.75
+  },
+  "textures": {
+   "straight": 0,
+   "wavy": 0,
+   "curly": 0.35,
+   "coily": 1
+  },
+  "min_length_mm": 3,
+  "geometry": {
+   "height": 0.03,
+   "width": 0.3,
+   "fringe": 0.05
+  },
+  "hairline_note": "A sharp front edge is part of the look; keep it natural if it is receding.",
+  "receding_fit": 0.45,
+  "maintenance": "medium",
+  "visit_weeks": [
+   2,
+   3
+  ],
+  "routine": "Brush daily, wave pomade, and a durag at night. Waves take weeks of brushing to form.",
+  "products": [
+   "wave pomade",
+   "medium brush",
+   "durag"
+  ],
+  "barber_instructions": "Waves: 1.5 to 2 guard with the grain, low taper, crisp line-up. Don't cut against the grain.",
+  "tags": [
+   "short",
+   "professional"
+  ],
+  "prompt": "360 waves: very short natural hair with concentric ripple waves radiating from the crown, crisp line-up, low taper"
+ },
+ {
+  "slug": "short-locs",
+  "name": "Short Locs",
+  "audience": "men",
+  "category": "afro",
+  "description": "Locs kept around ear length or shorter, worn free.",
+  "fade_type": "none",
+  "fade_height": "none",
+  "top_mm": [
+   50,
+   120
+  ],
+  "sides_mm": [
+   40,
+   100
+  ],
+  "face_shapes": {
+   "oval": 0.95,
+   "round": 0.6,
+   "square": 0.75,
+   "oblong": 0.75,
+   "heart": 0.9,
+   "diamond": 0.9,
+   "triangle": 0.65
+  },
+  "textures": {
+   "straight": 0,
+   "wavy": 0.1,
+   "curly": 0.6,
+   "coily": 1
+  },
+  "min_length_mm": 40,
+  "geometry": {
+   "height": 0.5,
+   "width": 0.7,
+   "fringe": 0.45
+  },
+  "hairline_note": "Avoid tight retwists at the front, which pull on the hairline.",
+  "receding_fit": 0.4,
+  "maintenance": "medium",
+  "visit_weeks": [
+   4,
+   6
+  ],
+  "routine": "Wash, retwist every four to six weeks, oil the scalp lightly.",
+  "products": [
+   "loc gel",
+   "light scalp oil"
+  ],
+  "barber_instructions": "Starter or short locs: medium parts, tidy the nape, light edge only. Keep front tension low.",
+  "tags": [
+   "longer-top"
+  ],
+  "prompt": "short locs: neat medium-width dreadlocks around ear length, worn loose"
+ },
+ {
+  "slug": "dreadlock-fade",
+  "name": "Dreadlock Fade",
+  "audience": "men",
+  "category": "afro",
+  "description": "Locs on top with faded sides.",
+  "fade_type": "fade",
+  "fade_height": "mid",
+  "top_mm": [
+   80,
+   200
+  ],
+  "sides_mm": [
+   0,
+   8
+  ],
+  "face_shapes": {
+   "oval": 0.95,
+   "round": 0.85,
+   "square": 0.8,
+   "oblong": 0.6,
+   "heart": 0.75,
+   "diamond": 0.7,
+   "triangle": 0.65
+  },
+  "textures": {
+   "straight": 0,
+   "wavy": 0.1,
+   "curly": 0.6,
+   "coily": 1
+  },
+  "min_length_mm": 75,
+  "geometry": {
+   "height": 0.7,
+   "width": 0.15,
+   "fringe": 0.4
+  },
+  "hairline_note": "Keep the front locs loose to protect the hairline.",
+  "receding_fit": 0.4,
+  "maintenance": "medium",
+  "visit_weeks": [
+   2,
+   4
+  ],
+  "routine": "Retwist every four to six weeks and refresh the fade every two or three.",
+  "products": [
+   "loc gel",
+   "light scalp oil"
+  ],
+  "barber_instructions": "Keep the locs on top, section cleanly at the ridge, mid skin fade on the sides and back.",
+  "tags": [
+   "trendy",
+   "longer-top"
+  ],
+  "prompt": "a dreadlock fade: dreadlocks on top falling to the side, clean mid skin-faded sides"
+ },
+ {
+  "slug": "cornrows",
+  "name": "Cornrows",
+  "audience": "men",
+  "category": "afro",
+  "description": "Braids worked flat to the scalp in straight or curved rows.",
+  "fade_type": "none",
+  "fade_height": "none",
+  "top_mm": [
+   60,
+   200
+  ],
+  "sides_mm": [
+   50,
+   200
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.7,
+   "square": 0.85,
+   "oblong": 0.6,
+   "heart": 0.7,
+   "diamond": 0.75,
+   "triangle": 0.7
+  },
+  "textures": {
+   "straight": 0.05,
+   "wavy": 0.25,
+   "curly": 0.8,
+   "coily": 1
+  },
+  "min_length_mm": 60,
+  "geometry": {
+   "height": 0.05,
+   "width": 0.3,
+   "fringe": 0
+  },
+  "hairline_note": "Pulls the hair back and shows the full edge; ask for low tension.",
+  "receding_fit": 0.2,
+  "maintenance": "medium",
+  "visit_weeks": [
+   2,
+   4
+  ],
+  "routine": "Wrap at night, oil the scalp, and take them out after two to four weeks.",
+  "products": [
+   "scalp oil",
+   "braid foam"
+  ],
+  "barber_instructions": "Braider: six to eight straight-back cornrows, medium size, low tension at the edges.",
+  "tags": [
+   "low-maintenance",
+   "trendy"
+  ],
+  "prompt": "cornrows: neat straight-back braids flat to the scalp with clean parts"
+ },
+ {
+  "slug": "box-braids",
+  "name": "Box Braids",
+  "audience": "men",
+  "category": "afro",
+  "description": "Individual braids from square parts, worn loose or tied.",
+  "fade_type": "none",
+  "fade_height": "none",
+  "top_mm": [
+   80,
+   250
+  ],
+  "sides_mm": [
+   60,
+   250
+  ],
+  "face_shapes": {
+   "oval": 0.95,
+   "round": 0.6,
+   "square": 0.75,
+   "oblong": 0.7,
+   "heart": 0.9,
+   "diamond": 0.95,
+   "triangle": 0.65
+  },
+  "textures": {
+   "straight": 0.05,
+   "wavy": 0.3,
+   "curly": 0.85,
+   "coily": 1
+  },
+  "min_length_mm": 75,
+  "geometry": {
+   "height": 0.4,
+   "width": 0.65,
+   "fringe": 0.35
+  },
+  "hairline_note": "Weight pulls on the front, so keep braids there small and light.",
+  "receding_fit": 0.2,
+  "maintenance": "medium",
+  "visit_weeks": [
+   4,
+   6
+  ],
+  "routine": "Wrap at night and moisturise the scalp. Rest the hair between sets.",
+  "products": [
+   "braid foam",
+   "scalp oil"
+  ],
+  "barber_instructions": "Braider: medium box braids to jaw length, square parts, low tension at the front.",
+  "tags": [
+   "trendy",
+   "longer-top"
+  ],
+  "prompt": "men's box braids: individual medium braids with square parts, hanging to around jaw length"
+ },
+ {
+  "slug": "twists",
+  "name": "Twists",
+  "audience": "men",
+  "category": "afro",
+  "description": "Two-strand twists with defined, rope-like texture.",
+  "fade_type": "taper",
+  "fade_height": "low",
+  "top_mm": [
+   40,
+   100
+  ],
+  "sides_mm": [
+   5,
+   40
+  ],
+  "face_shapes": {
+   "oval": 0.95,
+   "round": 0.75,
+   "square": 0.8,
+   "oblong": 0.75,
+   "heart": 0.9,
+   "diamond": 0.9,
+   "triangle": 0.7
+  },
+  "textures": {
+   "straight": 0,
+   "wavy": 0.1,
+   "curly": 0.75,
+   "coily": 1
+  },
+  "min_length_mm": 38,
+  "geometry": {
+   "height": 0.55,
+   "width": 0.45,
+   "fringe": 0.35
+  },
+  "hairline_note": "Falls forward easily, which softens a high hairline.",
+  "receding_fit": 0.65,
+  "maintenance": "medium",
+  "visit_weeks": [
+   3,
+   5
+  ],
+  "routine": "Twist on damp hair with cream or gel. Lasts two to four weeks.",
+  "products": [
+   "twisting cream",
+   "satin cap"
+  ],
+  "barber_instructions": "Two-strand twists on top, 5-7 cm, with a low taper at temples and nape.",
+  "tags": [
+   "trendy",
+   "longer-top"
+  ],
+  "prompt": "two-strand twists: defined rope-like medium-length twists on top with a low taper"
+ },
+ {
+  "slug": "burst-fade-mohawk",
+  "name": "Burst Fade Mohawk",
+  "audience": "men",
+  "category": "afro",
+  "description": "A curved burst around the ear leaves a wide strip from front to nape. Also called the South of France.",
+  "fade_type": "burst",
+  "fade_height": "high",
+  "top_mm": [
+   30,
+   80
+  ],
+  "sides_mm": [
+   0,
+   6
+  ],
+  "face_shapes": {
+   "oval": 0.85,
+   "round": 0.95,
+   "square": 0.75,
+   "oblong": 0.35,
+   "heart": 0.65,
+   "diamond": 0.55,
+   "triangle": 0.65
+  },
+  "textures": {
+   "straight": 0.4,
+   "wavy": 0.6,
+   "curly": 0.95,
+   "coily": 1
+  },
+  "min_length_mm": 28,
+  "geometry": {
+   "height": 0.8,
+   "width": 0.1,
+   "fringe": 0.2
+  },
+  "hairline_note": "The strip needs a solid front centre; temples don't matter much.",
+  "receding_fit": 0.6,
+  "maintenance": "high",
+  "visit_weeks": [
+   2,
+   3
+  ],
+  "routine": "Define the strip with curl cream or a sponge.",
+  "products": [
+   "curl cream",
+   "hair sponge"
+  ],
+  "barber_instructions": "Burst fade mohawk: skin burst around the ears, strip kept wide to the nape, 5 cm on top.",
+  "tags": [
+   "trendy",
+   "longer-top"
+  ],
+  "prompt": "a burst fade mohawk (South of France): textured strip from front to nape with burst-faded sides around the ears"
+ },
+ {
+  "slug": "crew-cut",
+  "name": "Crew Cut",
+  "audience": "men",
+  "category": "classic",
+  "description": "Short on top, slightly longer at the front, tapered on the sides.",
+  "fade_type": "taper",
+  "fade_height": "mid",
+  "top_mm": [
+   12,
+   28
+  ],
+  "sides_mm": [
+   3,
+   9
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.75,
+   "square": 1,
+   "oblong": 0.75,
+   "heart": 0.7,
+   "diamond": 0.7,
+   "triangle": 0.75
+  },
+  "textures": {
+   "straight": 1,
+   "wavy": 0.95,
+   "curly": 0.7,
+   "coily": 0.7
+  },
+  "min_length_mm": 12,
+  "geometry": {
+   "height": 0.25,
+   "width": 0.25,
+   "fringe": 0.1
+  },
+  "hairline_note": "Low contrast makes mild recession hard to notice.",
+  "receding_fit": 0.85,
+  "maintenance": "low",
+  "visit_weeks": [
+   3,
+   4
+  ],
+  "routine": "Towel-dry and go.",
+  "products": [
+   "light matte cream"
+  ],
+  "barber_instructions": "Crew cut: 5 to 7 guard at the front, shorter at the crown, tapered 2 to 3 guard sides.",
+  "tags": [
+   "low-maintenance",
+   "short",
+   "professional"
+  ],
+  "prompt": "a crew cut: short tapered sides, short top slightly longer at the front"
+ },
+ {
+  "slug": "buzz-cut",
+  "name": "Buzz Cut",
+  "audience": "men",
+  "category": "classic",
+  "description": "One guard all over. Nothing to style.",
+  "fade_type": "none",
+  "fade_height": "none",
+  "top_mm": [
+   2,
+   9
+  ],
+  "sides_mm": [
+   2,
+   9
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.55,
+   "square": 1,
+   "oblong": 0.65,
+   "heart": 0.55,
+   "diamond": 0.6,
+   "triangle": 0.6
+  },
+  "textures": {
+   "straight": 0.95,
+   "wavy": 0.95,
+   "curly": 0.95,
+   "coily": 1
+  },
+  "min_length_mm": 2,
+  "geometry": {
+   "height": 0.02,
+   "width": 0.15,
+   "fringe": 0
+  },
+  "hairline_note": "Evens out thinning and recession better than any longer style.",
+  "receding_fit": 1,
+  "maintenance": "low",
+  "visit_weeks": [
+   1,
+   3
+  ],
+  "routine": "None. SPF on the scalp outdoors.",
+  "products": [
+   "SPF"
+  ],
+  "barber_instructions": "Buzz: 2 or 3 guard all over, tapered neckline, natural front.",
+  "tags": [
+   "low-maintenance",
+   "short"
+  ],
+  "prompt": "a buzz cut: uniformly very short clipped hair all over"
+ },
+ {
+  "slug": "side-part",
+  "name": "Side Part",
+  "audience": "men",
+  "category": "classic",
+  "description": "A defined part with the top combed across. Reliable in any formal setting.",
+  "fade_type": "taper",
+  "fade_height": "low",
+  "top_mm": [
+   50,
+   90
+  ],
+  "sides_mm": [
+   9,
+   22
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.75,
+   "square": 0.9,
+   "oblong": 0.75,
+   "heart": 0.85,
+   "diamond": 0.85,
+   "triangle": 0.8
+  },
+  "textures": {
+   "straight": 1,
+   "wavy": 0.95,
+   "curly": 0.45,
+   "coily": 0.1
+  },
+  "min_length_mm": 45,
+  "geometry": {
+   "height": 0.4,
+   "width": 0.5,
+   "fringe": 0.15
+  },
+  "hairline_note": "Part on the stronger side if one corner sits higher.",
+  "receding_fit": 0.5,
+  "maintenance": "medium",
+  "visit_weeks": [
+   3,
+   5
+  ],
+  "routine": "Part while damp, comb over, finish with cream or pomade.",
+  "products": [
+   "cream pomade",
+   "comb"
+  ],
+  "barber_instructions": "Side part: 6-7 cm on top, scissor-cut tapered sides, follow my natural part.",
+  "tags": [
+   "professional",
+   "longer-top"
+  ],
+  "prompt": "a classic side part: hair neatly parted at the side and combed across, scissor-tapered sides"
+ },
+ {
+  "slug": "classic-taper",
+  "name": "Classic Taper",
+  "audience": "men",
+  "category": "classic",
+  "description": "Gradual scissor taper with a natural, balanced outline.",
+  "fade_type": "taper",
+  "fade_height": "low",
+  "top_mm": [
+   40,
+   70
+  ],
+  "sides_mm": [
+   9,
+   25
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.7,
+   "square": 0.85,
+   "oblong": 0.9,
+   "heart": 0.85,
+   "diamond": 0.9,
+   "triangle": 0.75
+  },
+  "textures": {
+   "straight": 1,
+   "wavy": 1,
+   "curly": 0.8,
+   "coily": 0.5
+  },
+  "min_length_mm": 38,
+  "geometry": {
+   "height": 0.4,
+   "width": 0.55,
+   "fringe": 0.2
+  },
+  "hairline_note": "Keeps weight around the temples, which hides mild unevenness.",
+  "receding_fit": 0.65,
+  "maintenance": "low",
+  "visit_weeks": [
+   4,
+   6
+  ],
+  "routine": "Finger-style with light cream.",
+  "products": [
+   "light cream"
+  ],
+  "barber_instructions": "Classic taper: scissor-cut, 5 cm on top, gradually shorter to a tapered nape. No clipper line.",
+  "tags": [
+   "professional",
+   "low-maintenance",
+   "longer-top"
+  ],
+  "prompt": "a classic scissor taper: medium-short natural hair gradually tapering at sides and nape"
+ },
+ {
+  "slug": "short-back-and-sides",
+  "name": "Short Back and Sides",
+  "audience": "men",
+  "category": "classic",
+  "description": "Clipped back and sides with a longer, simple top.",
+  "fade_type": "taper",
+  "fade_height": "mid",
+  "top_mm": [
+   30,
+   60
+  ],
+  "sides_mm": [
+   3,
+   12
+  ],
+  "face_shapes": {
+   "oval": 1,
+   "round": 0.85,
+   "square": 0.95,
+   "oblong": 0.7,
+   "heart": 0.75,
+   "diamond": 0.75,
+   "triangle": 0.75
+  },
+  "textures": {
+   "straight": 1,
+   "wavy": 0.95,
+   "curly": 0.75,
+   "coily": 0.5
+  },
+  "min_length_mm": 28,
+  "geometry": {
+   "height": 0.45,
+   "width": 0.28,
+   "fringe": 0.2
+  },
+  "hairline_note": "The top can be worn forward or across to suit the hairline.",
+  "receding_fit": 0.75,
+  "maintenance": "low",
+  "visit_weeks": [
+   3,
+   5
+  ],
+  "routine": "A little paste, any direction.",
+  "products": [
+   "matte paste"
+  ],
+  "barber_instructions": "Short back and sides: 2 to 3 guard, tapered neckline, 4-5 cm on top, blended.",
+  "tags": [
+   "professional",
+   "low-maintenance",
+   "short"
+  ],
+  "prompt": "a short back and sides: neatly clipped sides and back, medium-short top"
+ }
+]

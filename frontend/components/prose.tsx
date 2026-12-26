@@ -1,0 +1,2 @@
+export const Prose = ({ title, sections }: { title: string; sections: [string, React.ReactNode][] }) =>
+  <article className="wrap max-w-3xl py-10 md:py-14"><h1 className="text-5xl md:text-7xl">{title}</h1><p className="mt-4 text-muted">Last updated December 2026</p>{sections.map(([h, b]) => <section key={h} className="mt-9"><h2 className="text-3xl">{h}</h2><div className="mt-3 space-y-3 text-[1.05rem] text-[#cdd1db]">{b}</div></section>)}</article>;

@@ -1,0 +1,11 @@
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.env
+.storage
+node_modules
+.next
+.DS_Store
+backend/tests/fixtures/portrait.jpg
+frontend/e2e/.camera.mjpeg
